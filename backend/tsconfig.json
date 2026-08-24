@@ -1,0 +1,24 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "CommonJS",
+    "target": "ES2020",
+    "types": ["node"],
+    "lib": ["ES2020"],
+    "sourceMap": true,
+    "pretty": true,
+
+    "noUnusedLocals": true,
+
+    "strict": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true
+  },
+  "includes": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
